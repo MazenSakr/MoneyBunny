@@ -1,0 +1,1 @@
+ALTER TABLE `merchant_rules` ADD `schedule_id` integer;

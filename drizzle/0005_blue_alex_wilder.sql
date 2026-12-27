@@ -1,0 +1,1 @@
+ALTER TABLE `wallets` ADD `role` text DEFAULT 'everyday' NOT NULL;
